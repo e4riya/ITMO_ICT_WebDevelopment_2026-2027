@@ -1,0 +1,1482 @@
+
+<!doctype html>
+<html lang="ru" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+      
+        <link rel="prev" href="../..">
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+    
+    
+      
+        <title>Отчёт - Веб-программирование. Котков Дмитрий. K3340</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    <body dir="ltr">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#1" class="md-skip">
+          Перейти к содержанию
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Верхний колонтитул">
+    <a href="../.." title="Веб-программирование. Котков Дмитрий. K3340" class="md-header__button md-logo" aria-label="Веб-программирование. Котков Дмитрий. K3340" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Веб-программирование. Котков Дмитрий. K3340
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Отчёт
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Поиск" placeholder="Поиск" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Поиск">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Очистить" aria-label="Очистить" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Инициализация поиска
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Навигация" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="Веб-программирование. Котков Дмитрий. K3340" class="md-nav__button md-logo" aria-label="Веб-программирование. Котков Дмитрий. K3340" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Веб-программирование. Котков Дмитрий. K3340
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Главная
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ЛР1
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    ЛР1
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Отчёт
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Отчёт
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Содержание">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Содержание
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Цель
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#1-udp" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Обмен сообщениями по UDP
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-tcp" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Решение квадратного уравнения по TCP
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-html-" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Раздача HTML-страницы
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-tcp-" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. Многопользовательский TCP-чат
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. Журнал оценок
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Примеры запуска
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Проверка
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Вывод
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Источники
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#python" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Листинги Python
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Листинги Python">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#task1serverpy" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        task1/server.py
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#task1clientpy" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        task1/client.py
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#task2serverpy" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        task2/server.py
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#task2clientpy" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        task2/client.py
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#task3serverpy" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        task3/server.py
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#task4serverpy" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        task4/server.py
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#task4clientpy" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        task4/client.py
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#task5serverpy" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        task5/server.py
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#web_httppy" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        web_http.py
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Содержание">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Содержание
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Цель
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#1-udp" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Обмен сообщениями по UDP
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-tcp" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Решение квадратного уравнения по TCP
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-html-" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Раздача HTML-страницы
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-tcp-" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. Многопользовательский TCP-чат
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. Журнал оценок
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Примеры запуска
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Проверка
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Вывод
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Источники
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#python" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Листинги Python
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Листинги Python">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#task1serverpy" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        task1/server.py
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#task1clientpy" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        task1/client.py
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#task2serverpy" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        task2/server.py
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#task2clientpy" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        task2/client.py
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#task3serverpy" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        task3/server.py
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#task4serverpy" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        task4/server.py
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#task4clientpy" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        task4/client.py
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#task5serverpy" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        task5/server.py
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#web_httppy" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        web_http.py
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="1">ЛР1. Работа с сокетами</h1>
+<p><strong>Студент</strong> — Котков Дмитрий Александрович<br />
+<strong>Группа</strong> — K3340<br />
+<strong>Номер в журнале</strong> — 18<br />
+<strong>Вариант</strong> — 2</p>
+<h2 id="_1">Цель</h2>
+<p>Реализовать клиент-серверные приложения на Python с помощью модуля <code>socket</code> и изучить обмен данными по UDP, TCP и HTTP.</p>
+<h2 id="1-udp">1. Обмен сообщениями по UDP</h2>
+<p>Сервер привязывает сокет <code>SOCK_DGRAM</code> к порту 9001. Клиент отправляет датаграмму вызовом <code>sendto()</code>. Сервер через <code>recvfrom()</code> получает сообщение и адрес отправителя, выводит сообщение и отправляет ответ по полученному адресу. Клиент ждёт ответ до пяти секунд.</p>
+<table>
+<thead>
+<tr>
+<th>Терминал</th>
+<th>Вывод</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Сервер</td>
+<td><code>Hello, server</code></td>
+</tr>
+<tr>
+<td>Клиент</td>
+<td><code>Hello, client</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="2-tcp">2. Решение квадратного уравнения по TCP</h2>
+<p>Для номера 18 получается вариант 2 по формуле <code>(18 - 1) % 4 + 1</code>. Клиент вводит с клавиатуры коэффициенты <code>a</code>, <code>b</code> и <code>c</code> уравнения <code>ax² + bx + c = 0</code>, соединяется с сервером на порту 9002 и отправляет запрос вида <code>{"a": 1, "b": -3, "c": 2}</code> в JSON. Сервер вычисляет дискриминант <code>D = b² − 4ac</code> и возвращает <code>{"roots": [1.0, 2.0]}</code> или объект с полем <code>error</code>. Каждая запись завершается переводом строки, по которому получатель определяет её границу в TCP-потоке.</p>
+<table>
+<thead>
+<tr>
+<th>Коэффициенты a, b, c</th>
+<th>Результат</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1, −3, 2</td>
+<td>Два корня — 1 и 2</td>
+</tr>
+<tr>
+<td>1, 2, 1</td>
+<td>Один корень — −1</td>
+</tr>
+<tr>
+<td>1, 0, 1</td>
+<td>Действительных корней нет</td>
+</tr>
+<tr>
+<td>0, 1, 2</td>
+<td>Ошибка — у квадратного уравнения a не может быть равно нулю</td>
+</tr>
+</tbody>
+</table>
+<h2 id="3-html-">3. Раздача HTML-страницы</h2>
+<p>Сервер на порту 8080 принимает <code>GET /</code> или <code>GET /index.html</code>, читает <code>task3/index.html</code> как байты и отправляет ответ <code>200 OK</code>. Заголовок <code>Content-Length</code> содержит длину тела в байтах, что важно для русскоязычной страницы в UTF-8. Запрос неизвестного пути возвращает <code>404 Not Found</code>.</p>
+<h2 id="4-tcp-">4. Многопользовательский TCP-чат</h2>
+<p>Сервер запускает поток <code>threading.Thread</code> на каждое подключение. Клиент передаёт имя при входе. Сервер проверяет уникальность имени без учёта регистра и хранит активных пользователей в словаре, доступ к которому защищён блокировкой. Вторая блокировка на каждого пользователя не даёт двум потокам перемешать данные при записи в один сокет.</p>
+<p>Один и тот же скрипт клиента можно запустить несколько раз. Отдельный поток клиента принимает сообщения, пока основной поток ждёт ввод. Сервер рассылает сообщение всем остальным участникам. Команда <code>/quit</code> или закрытие сокета освобождает имя. Для проверки можно подключить Анну, Бориса и Веру, отправить сообщение от Анны и увидеть его у Бориса и Веры.</p>
+<h2 id="5">5. Журнал оценок</h2>
+<p>Сервер на порту 8081 читает стартовую строку, заголовки и тело HTTP-запроса из TCP-сокета. <code>GET /</code> возвращает HTML с формой и таблицей. <code>POST /</code> разбирает поля <code>subject</code> и <code>grade</code>, добавляет оценку и отвечает <code>303 See Other</code> с перенаправлением на <code>/</code>. При обновлении страницы браузер повторяет GET.</p>
+<p>Журнал хранится в JSON-файле. Ключ словаря — название дисциплины, значение — список её оценок. После добавления оценок 5 и 4 по математике получаем:</p>
+<pre><code class="language-json">{
+  &quot;Математика&quot;: [5, 4]
+}
+</code></pre>
+<h2 id="_2">Примеры запуска</h2>
+<p>Команды выполняются из каталога лабораторной. Сервер каждого задания запускается в отдельном терминале по команде из <code>README.md</code>.</p>
+<pre><code class="language-text">$ python task1/client.py
+Hello, client
+
+$ python task2/client.py
+Коэффициент a: 1
+Коэффициент b: -3
+Коэффициент c: 2
+Действительные корни: 1, 2
+</code></pre>
+<p>У клиента Бориса после отправки сообщения Анной:</p>
+<pre><code class="language-text">Анна: Привет всем
+* Анна вышел из чата
+</code></pre>
+<p>Запросы к HTTP-серверам можно повторить из терминала:</p>
+<pre><code class="language-bash">curl -i http://127.0.0.1:8080/
+curl -i --data-urlencode 'subject=Математика' --data 'grade=5' http://127.0.0.1:8081/
+curl -i --data-urlencode 'subject=Математика' --data 'grade=4' http://127.0.0.1:8081/
+curl -i http://127.0.0.1:8081/
+</code></pre>
+<p>Первый запрос возвращает <code>200 OK</code> и содержимое <code>index.html</code>. Оба POST возвращают <code>303 See Other</code>. Последний GET возвращает <code>200 OK</code> и строку «Математика» с оценками «5, 4».</p>
+<h2 id="_3">Проверка</h2>
+<p>Проверены обмен UDP-сообщениями, решение квадратного уравнения с двумя, одним и без действительных корней, а также обработка нулевого коэффициента a, отдача <code>index.html</code> и ответ <code>404</code>. В TCP-чате проверены рассылка между тремя участниками, отклонение повторного имени и освобождение имени после <code>/quit</code>. Для журнала проверены отклонение оценки 9, группировка двух оценок по одной дисциплине и чтение сохранённых данных после перезапуска.</p>
+<h2 id="_4">Вывод</h2>
+<p>UDP передаёт отдельные датаграммы с адресом отправителя. TCP передаёт поток байтов, поэтому протокол калькулятора и чата выделяет сообщения по переводу строки, а HTTP использует пустую строку после заголовков и длину тела в байтах. Потоки чата позволяют обслуживать несколько TCP-соединений одновременно.</p>
+<h2 id="_5">Источники</h2>
+<ul>
+<li><a href="https://docs.python.org/3/howto/sockets.html">Socket Programming HOWTO</a></li>
+<li><a href="https://rendex85.github.io/ITMO_ICT_WebDevelopment_Docs/lab1/practice1/">Примеры реализации к лабораторной</a></li>
+</ul>
+<h2 id="python">Листинги Python</h2>
+<h3 id="task1serverpy"><code>task1/server.py</code></h3>
+<pre><code class="language-python">import socket
+
+ADDRESS = (&quot;127.0.0.1&quot;, 9001)
+
+if __name__ == &quot;__main__&quot;:
+    with socket.socket(socket.AF_INET, socket.SOCK_DGRAM) as server:
+        server.bind(ADDRESS)
+        print(f&quot;UDP-сервер на {ADDRESS[0]}:{ADDRESS[1]}&quot;, flush=True)
+        while True:
+            message, client = server.recvfrom(4096)
+            print(message.decode(&quot;utf-8&quot;, errors=&quot;replace&quot;), flush=True)
+            server.sendto(b&quot;Hello, client&quot;, client)
+</code></pre>
+<h3 id="task1clientpy"><code>task1/client.py</code></h3>
+<pre><code class="language-python">import socket
+from server import ADDRESS
+
+if __name__ == &quot;__main__&quot;:
+    with socket.socket(socket.AF_INET, socket.SOCK_DGRAM) as client:
+        client.settimeout(5)
+        client.sendto(b&quot;Hello, server&quot;, ADDRESS)
+        try:
+            response, _ = client.recvfrom(4096)
+            print(response.decode(&quot;utf-8&quot;))
+        except TimeoutError:
+            raise SystemExit(&quot;Сервер не ответил за 5 секунд.&quot;)
+</code></pre>
+<h3 id="task2serverpy"><code>task2/server.py</code></h3>
+<pre><code class="language-python">import json
+import math
+import socket
+
+ADDRESS = (&quot;127.0.0.1&quot;, 9002)
+
+
+def solve(a, b, c):
+    if not all(math.isfinite(value) for value in (a, b, c)):
+        raise ValueError(&quot;Коэффициенты должны быть конечными числами.&quot;)
+    if a == 0:
+        raise ValueError(&quot;У квадратного уравнения a не может быть равно нулю.&quot;)
+    # Масштабируем коэффициенты общей степенью двойки, чтобы уменьшить
+    # риск переполнения при вычислении дискриминанта.
+    _, exponent = math.frexp(max(abs(a), abs(b), abs(c)))
+    a, b, c = (math.ldexp(value, -exponent) for value in (a, b, c))
+    if a == 0:
+        raise ValueError(&quot;Коэффициенты слишком сильно различаются по величине.&quot;)
+    discriminant = b * b - 4 * a * c
+    if discriminant &lt; 0:
+        return []
+    if discriminant == 0:
+        return [-0.5 * b / a]
+    # Выбираем знак, при котором сложение сохраняет точность.
+    q = -0.5 * (b + math.copysign(math.sqrt(discriminant), b))
+    return sorted([q / a, c / q])
+
+
+def respond(line):
+    try:
+        request = json.loads(line)
+        a, b, c = (float(request[name]) for name in (&quot;a&quot;, &quot;b&quot;, &quot;c&quot;))
+        roots = solve(a, b, c)
+        if not all(map(math.isfinite, roots)):
+            raise ValueError(&quot;Результат выходит за диапазон чисел Python float.&quot;)
+        result = {&quot;roots&quot;: roots}
+    except (KeyError, TypeError, OverflowError, ZeroDivisionError, json.JSONDecodeError):
+        result = {&quot;error&quot;: &quot;Ожидается JSON с тремя числовыми коэффициентами a, b и c.&quot;}
+    except ValueError as error:
+        result = {&quot;error&quot;: str(error)}
+    return json.dumps(result, ensure_ascii=False, allow_nan=False)
+
+
+if __name__ == &quot;__main__&quot;:
+    with socket.socket() as server:
+        server.setsockopt(socket.SOL_SOCKET, socket.SO_REUSEADDR, 1)
+        server.bind(ADDRESS)
+        server.listen()
+        print(f&quot;TCP-калькулятор на {ADDRESS[0]}:{ADDRESS[1]}&quot;, flush=True)
+        while True:
+            client, _ = server.accept()
+            with client, client.makefile(&quot;rb&quot;) as stream:
+                client.settimeout(5)
+                try:
+                    line = stream.readline(4097)
+                    if not line:
+                        continue
+                    if len(line) &gt; 4096 or not line.endswith(b&quot;\n&quot;):
+                        result = json.dumps({&quot;error&quot;: &quot;Ожидается строка до 4096 байт с переводом строки.&quot;},
+                                            ensure_ascii=False)
+                    else:
+                        result = respond(line)
+                    client.sendall((result + &quot;\n&quot;).encode(&quot;utf-8&quot;))
+                except OSError as error:
+                    print(f&quot;Соединение закрыто: {error}&quot;, flush=True)
+</code></pre>
+<h3 id="task2clientpy"><code>task2/client.py</code></h3>
+<pre><code class="language-python">import json
+import math
+import socket
+
+from server import ADDRESS
+
+
+def read_coefficient(name):
+    while True:
+        try:
+            value = float(input(f&quot;Коэффициент {name}: &quot;).replace(&quot;,&quot;, &quot;.&quot;))
+            if math.isfinite(value):
+                return value
+        except ValueError:
+            pass
+        print(&quot;Введите конечное число.&quot;)
+
+
+def main():
+    try:
+        coefficients = {name: read_coefficient(name) for name in (&quot;a&quot;, &quot;b&quot;, &quot;c&quot;)}
+        request = (json.dumps(coefficients) + &quot;\n&quot;).encode(&quot;utf-8&quot;)
+        with socket.create_connection(ADDRESS, timeout=5) as client, client.makefile(&quot;rb&quot;) as stream:
+            client.sendall(request)
+            result = json.loads(stream.readline())
+    except (OSError, EOFError, ValueError) as error:
+        raise SystemExit(f&quot;Ошибка: {error}&quot;)
+    if &quot;error&quot; in result:
+        raise SystemExit(result[&quot;error&quot;])
+    roots = result[&quot;roots&quot;]
+    formatted = &quot;, &quot;.join(f&quot;{root:.12g}&quot; for root in roots)
+    print(&quot;Действительные корни:&quot;, formatted or &quot;нет&quot;)
+
+
+if __name__ == &quot;__main__&quot;:
+    main()
+</code></pre>
+<h3 id="task3serverpy"><code>task3/server.py</code></h3>
+<pre><code class="language-python">from pathlib import Path
+
+from web_http import serve
+
+INDEX = Path(__file__).with_name(&quot;index.html&quot;)
+
+
+def handle(method, path, headers, body):
+    if method != &quot;GET&quot;:
+        return 405, b&quot;Method Not Allowed&quot;, {&quot;Allow&quot;: &quot;GET&quot;}
+    if path not in (&quot;/&quot;, &quot;/index.html&quot;):
+        return 404, b&quot;Not Found&quot;
+    try:
+        return 200, INDEX.read_bytes()
+    except OSError:
+        return 500, b&quot;Cannot read index.html&quot;
+
+
+if __name__ == &quot;__main__&quot;:
+    serve(8080, handle)
+</code></pre>
+<h3 id="task4serverpy"><code>task4/server.py</code></h3>
+<pre><code class="language-python">import socket
+import threading
+
+ADDRESS = (&quot;127.0.0.1&quot;, 9004)
+MAX_LINE = 4096
+users = {}
+users_lock = threading.Lock()
+
+
+class User:
+    def __init__(self, connection):
+        self.connection = connection
+        self.write_lock = threading.Lock()
+
+    def send(self, message):
+        with self.write_lock:
+            self.connection.sendall((message + &quot;\n&quot;).encode(&quot;utf-8&quot;))
+
+
+def read_line(stream):
+    line = stream.readline(MAX_LINE + 1)
+    if not line:
+        return None
+    if len(line) &gt; MAX_LINE or not line.endswith(b&quot;\n&quot;):
+        raise ValueError(&quot;Слишком длинная или незавершённая строка.&quot;)
+    return line.decode(&quot;utf-8&quot;).rstrip(&quot;\r\n&quot;)
+
+
+def broadcast(sender, message):
+    with users_lock:
+        recipients = [user for user in users.values() if user is not sender]
+    for user in recipients:
+        try:
+            user.send(message)
+        except OSError:
+            # Поток этого клиента удалит его из списка при закрытии соединения.
+            pass
+
+
+def handle(connection):
+    user = User(connection)
+    name = None
+    with connection, connection.makefile(&quot;rb&quot;) as stream:
+        try:
+            candidate = read_line(stream)
+            if candidate is None:
+                return
+            candidate = candidate.strip()
+            if not 1 &lt;= len(candidate) &lt;= 24 or not candidate.isprintable():
+                user.send(&quot;ERR Имя должно содержать от 1 до 24 печатных символов.&quot;)
+                return
+            with users_lock:
+                key = candidate.casefold()
+                if key not in users:
+                    user.send(f&quot;OK Вы вошли как {candidate}. Для выхода введите /quit.&quot;)
+                    users[key] = user
+                    name = candidate
+            if name is None:
+                user.send(&quot;ERR Имя уже занято.&quot;)
+                return
+            broadcast(user, f&quot;* {name} вошёл в чат&quot;)
+            while True:
+                message = read_line(stream)
+                if message is None or message == &quot;/quit&quot;:
+                    break
+                if message.strip():
+                    broadcast(user, f&quot;{name}: {message}&quot;)
+        except ValueError as error:
+            try:
+                user.send(f&quot;ERR {error}&quot;)
+            except OSError:
+                pass
+        except OSError:
+            pass
+        finally:
+            if name is not None:
+                with users_lock:
+                    del users[name.casefold()]
+                broadcast(user, f&quot;* {name} вышел из чата&quot;)
+
+
+if __name__ == &quot;__main__&quot;:
+    with socket.socket() as server:
+        server.setsockopt(socket.SOL_SOCKET, socket.SO_REUSEADDR, 1)
+        server.bind(ADDRESS)
+        server.listen()
+        print(f&quot;Чат на {ADDRESS[0]}:{ADDRESS[1]}&quot;, flush=True)
+        while True:
+            connection, _ = server.accept()
+            threading.Thread(target=handle, args=(connection,), daemon=True).start()
+</code></pre>
+<h3 id="task4clientpy"><code>task4/client.py</code></h3>
+<pre><code class="language-python">import argparse
+import socket
+import threading
+
+from server import ADDRESS, MAX_LINE
+
+
+def receive(stream, finished):
+    try:
+        for line in stream:
+            print(line.decode(&quot;utf-8&quot;).rstrip(&quot;\r\n&quot;), flush=True)
+    except OSError:
+        pass
+    finally:
+        finished.set()
+        print(&quot;Соединение закрыто.&quot;, flush=True)
+
+
+def main():
+    parser = argparse.ArgumentParser(description=&quot;Клиент TCP-чата&quot;)
+    parser.add_argument(&quot;name&quot;, nargs=&quot;?&quot;, help=&quot;имя в чате&quot;)
+    name = parser.parse_args().name
+    try:
+        if name is None:
+            name = input(&quot;Имя: &quot;).strip()
+        if not 1 &lt;= len(name) &lt;= 24 or not name.isprintable():
+            raise SystemExit(&quot;Имя должно содержать от 1 до 24 печатных символов.&quot;)
+        with socket.create_connection(ADDRESS, timeout=5) as client, client.makefile(&quot;rb&quot;) as stream:
+            client.sendall((name + &quot;\n&quot;).encode(&quot;utf-8&quot;))
+            greeting = stream.readline().decode(&quot;utf-8&quot;).rstrip()
+            if not greeting.startswith(&quot;OK &quot;):
+                raise SystemExit(greeting.removeprefix(&quot;ERR &quot;) or &quot;Сервер закрыл соединение.&quot;)
+            print(greeting[3:], flush=True)
+            client.settimeout(None)
+            finished = threading.Event()
+            receiver = threading.Thread(target=receive, args=(stream, finished), daemon=True)
+            receiver.start()
+            while not finished.is_set():
+                try:
+                    message = input()
+                except (EOFError, KeyboardInterrupt):
+                    message = &quot;/quit&quot;
+                if finished.is_set():
+                    break
+                line = (message + &quot;\n&quot;).encode(&quot;utf-8&quot;)
+                if len(line) &gt; MAX_LINE:
+                    print(f&quot;Сообщение должно занимать не более {MAX_LINE - 1} байт.&quot;)
+                    continue
+                client.sendall(line)
+                if message == &quot;/quit&quot;:
+                    break
+            client.shutdown(socket.SHUT_WR)
+            receiver.join(timeout=5)
+            if receiver.is_alive():
+                client.shutdown(socket.SHUT_RD)
+                receiver.join()
+    except (EOFError, KeyboardInterrupt):
+        pass
+    except OSError as error:
+        raise SystemExit(f&quot;Ошибка соединения: {error}&quot;)
+
+
+if __name__ == &quot;__main__&quot;:
+    main()
+</code></pre>
+<h3 id="task5serverpy"><code>task5/server.py</code></h3>
+<pre><code class="language-python">import json
+from html import escape
+from pathlib import Path
+from urllib.parse import parse_qs
+
+from web_http import serve
+
+DATA = Path(__file__).with_name(&quot;grades.json&quot;)
+
+
+def load_grades():
+    try:
+        return json.loads(DATA.read_text(encoding=&quot;utf-8&quot;))
+    except FileNotFoundError:
+        return {}
+
+
+def save_grades(grades):
+    temporary = DATA.with_suffix(&quot;.tmp&quot;)
+    temporary.write_text(json.dumps(grades, ensure_ascii=False, indent=2) + &quot;\n&quot;, encoding=&quot;utf-8&quot;)
+    temporary.replace(DATA)
+
+
+def render(grades):
+    rows = &quot;&quot;.join(
+        f&quot;&lt;tr&gt;&lt;th scope='row'&gt;{escape(subject)}&lt;/th&gt;&lt;td&gt;{', '.join(map(str, marks))}&lt;/td&gt;&lt;/tr&gt;&quot;
+        for subject, marks in grades.items()
+    )
+    if not rows:
+        rows = '&lt;tr&gt;&lt;td colspan=&quot;2&quot;&gt;Оценок пока нет.&lt;/td&gt;&lt;/tr&gt;'
+    return f&quot;&quot;&quot;&lt;!doctype html&gt;
+&lt;html lang=&quot;ru&quot;&gt;
+&lt;head&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;title&gt;Журнал оценок&lt;/title&gt;&lt;/head&gt;
+&lt;body&gt;
+&lt;h1&gt;Журнал оценок&lt;/h1&gt;
+&lt;form action=&quot;/&quot; method=&quot;post&quot;&gt;
+  &lt;label&gt;Дисциплина &lt;input name=&quot;subject&quot; required maxlength=&quot;120&quot;&gt;&lt;/label&gt;
+  &lt;label&gt;Оценка &lt;input name=&quot;grade&quot; type=&quot;number&quot; min=&quot;1&quot; max=&quot;5&quot; required&gt;&lt;/label&gt;
+  &lt;button&gt;Добавить&lt;/button&gt;
+&lt;/form&gt;
+&lt;table&gt;
+  &lt;thead&gt;&lt;tr&gt;&lt;th&gt;Дисциплина&lt;/th&gt;&lt;th&gt;Оценки&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;
+  &lt;tbody&gt;{rows}&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;/body&gt;
+&lt;/html&gt;&quot;&quot;&quot;.encode(&quot;utf-8&quot;)
+
+
+def handle(method, path, headers, body):
+    if path != &quot;/&quot;:
+        return 404, b&quot;Not Found&quot;
+    if method not in (&quot;GET&quot;, &quot;POST&quot;):
+        return 405, b&quot;Method Not Allowed&quot;, {&quot;Allow&quot;: &quot;GET, POST&quot;}
+    if method == &quot;POST&quot;:
+        content_type = headers.get(&quot;content-type&quot;, &quot;&quot;).split(&quot;;&quot;, 1)[0].strip().lower()
+        if content_type != &quot;application/x-www-form-urlencoded&quot;:
+            return 415, b&quot;Unsupported Media Type&quot;
+        try:
+            fields = parse_qs(body.decode(&quot;utf-8&quot;), keep_blank_values=True,
+                              errors=&quot;strict&quot;, max_num_fields=10)
+            subject, = fields[&quot;subject&quot;]
+            grade, = fields[&quot;grade&quot;]
+            subject = subject.strip()
+            if not 1 &lt;= len(subject) &lt;= 120 or grade not in (&quot;1&quot;, &quot;2&quot;, &quot;3&quot;, &quot;4&quot;, &quot;5&quot;):
+                raise ValueError
+        except (KeyError, ValueError):
+            return 400, &quot;Укажите дисциплину и оценку от 1 до 5.&quot;.encode(&quot;utf-8&quot;)
+    try:
+        grades = load_grades()
+        if method == &quot;GET&quot;:
+            return 200, render(grades)
+        grades.setdefault(subject, []).append(int(grade))
+        save_grades(grades)
+    except (OSError, ValueError):
+        return 500, b&quot;Cannot access the grade journal&quot;
+    return 303, b&quot;&quot;, {&quot;Location&quot;: &quot;/&quot;}
+
+
+if __name__ == &quot;__main__&quot;:
+    serve(8081, handle)
+</code></pre>
+<h3 id="web_httppy"><code>web_http.py</code></h3>
+<pre><code class="language-python">&quot;&quot;&quot;Чтение одного HTTP-запроса и отправка одного ответа поверх TCP.&quot;&quot;&quot;
+
+import socket
+from http import HTTPStatus
+
+MAX_LINE = 8192
+MAX_BODY = 65536
+
+
+class RequestError(Exception):
+    pass
+
+
+def read_request(stream):
+    line = stream.readline(MAX_LINE + 1)
+    if not line:
+        return None
+    parts = line.split()
+    if len(parts) != 3 or len(line) &gt; MAX_LINE or not line.endswith(b&quot;\r\n&quot;):
+        raise RequestError(400)
+    method, target, version = (part.decode(&quot;ascii&quot;) for part in parts)
+    if version not in (&quot;HTTP/1.0&quot;, &quot;HTTP/1.1&quot;) or not target.startswith(&quot;/&quot;):
+        raise RequestError(400)
+    headers = {}
+    for _ in range(100):
+        line = stream.readline(MAX_LINE + 1)
+        if line == b&quot;\r\n&quot;:
+            break
+        name, separator, value = line.partition(b&quot;:&quot;)
+        if not separator or len(line) &gt; MAX_LINE or not line.endswith(b&quot;\r\n&quot;):
+            raise RequestError(400)
+        name = name.decode(&quot;ascii&quot;).lower()
+        if not name or name != name.strip() or (name == &quot;content-length&quot; and name in headers):
+            raise RequestError(400)
+        headers[name] = value.decode(&quot;iso-8859-1&quot;).strip()
+    else:
+        raise RequestError(431)
+    if &quot;transfer-encoding&quot; in headers:
+        raise RequestError(501)
+    if method == &quot;POST&quot; and &quot;content-length&quot; not in headers:
+        raise RequestError(411)
+    size = headers.get(&quot;content-length&quot;, &quot;0&quot;)
+    if not size.isascii() or not size.isdecimal():
+        raise RequestError(400)
+    size = size.lstrip(&quot;0&quot;) or &quot;0&quot;
+    if len(size) &gt; len(str(MAX_BODY)) or int(size) &gt; MAX_BODY:
+        raise RequestError(413)
+    body = stream.read(int(size))
+    if len(body) != int(size):
+        raise RequestError(400)
+    return method, target.partition(&quot;?&quot;)[0], headers, body
+
+
+def send_response(client, status, body, headers=None):
+    response_headers = {
+        &quot;Content-Type&quot;: &quot;text/html; charset=utf-8&quot;,
+        &quot;Content-Length&quot;: str(len(body)),
+        &quot;Connection&quot;: &quot;close&quot;,
+        **(headers or {}),
+    }
+    lines = [f&quot;HTTP/1.1 {status} {HTTPStatus(status).phrase}&quot;]
+    lines.extend(f&quot;{name}: {value}&quot; for name, value in response_headers.items())
+    client.sendall((&quot;\r\n&quot;.join(lines) + &quot;\r\n\r\n&quot;).encode(&quot;ascii&quot;) + body)
+
+
+def serve(port, handle):
+    with socket.socket() as server:
+        server.setsockopt(socket.SOL_SOCKET, socket.SO_REUSEADDR, 1)
+        server.bind((&quot;127.0.0.1&quot;, port))
+        server.listen()
+        print(f&quot;http://127.0.0.1:{port}/&quot;, flush=True)
+        while True:
+            client, _ = server.accept()
+            with client, client.makefile(&quot;rb&quot;) as stream:
+                client.settimeout(5)
+                try:
+                    try:
+                        request = read_request(stream)
+                        if request is None:
+                            continue
+                        response = handle(*request)
+                    except (UnicodeError, RequestError) as error:
+                        status = error.args[0] if isinstance(error, RequestError) else 400
+                        response = status, HTTPStatus(status).phrase.encode(&quot;ascii&quot;)
+                    send_response(client, *response)
+                except OSError as error:
+                    print(f&quot;Соединение закрыто: {error}&quot;, flush=True)
+</code></pre>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": [], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "\u0421\u043a\u043e\u043f\u0438\u0440\u043e\u0432\u0430\u043d\u043e \u0432 \u0431\u0443\u0444\u0435\u0440", "clipboard.copy": "\u041a\u043e\u043f\u0438\u0440\u043e\u0432\u0430\u0442\u044c \u0432 \u0431\u0443\u0444\u0435\u0440", "search.result.more.one": "\u0415\u0449\u0451 1 \u043d\u0430 \u044d\u0442\u043e\u0439 \u0441\u0442\u0440\u0430\u043d\u0438\u0446\u0435", "search.result.more.other": "\u0415\u0449\u0451 # \u043d\u0430 \u044d\u0442\u043e\u0439 \u0441\u0442\u0440\u0430\u043d\u0438\u0446\u0435", "search.result.none": "\u0421\u043e\u0432\u043f\u0430\u0434\u0435\u043d\u0438\u0439 \u043d\u0435 \u043d\u0430\u0439\u0434\u0435\u043d\u043e", "search.result.one": "\u041d\u0430\u0439\u0434\u0435\u043d\u043e 1 \u0441\u043e\u0432\u043f\u0430\u0434\u0435\u043d\u0438\u0435", "search.result.other": "\u041d\u0430\u0439\u0434\u0435\u043d\u043e \u0441\u043e\u0432\u043f\u0430\u0434\u0435\u043d\u0438\u0439: #", "search.result.placeholder": "\u041d\u0430\u0447\u043d\u0438\u0442\u0435 \u043f\u0435\u0447\u0430\u0442\u0430\u0442\u044c \u0434\u043b\u044f \u043f\u043e\u0438\u0441\u043a\u0430", "search.result.term.missing": "\u041e\u0442\u0441\u0443\u0442\u0441\u0442\u0432\u0443\u0435\u0442", "select.version": "\u0412\u044b\u0431\u0435\u0440\u0438\u0442\u0435 \u0432\u0435\u0440\u0441\u0438\u044e"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+    
+  </body>
+</html>
